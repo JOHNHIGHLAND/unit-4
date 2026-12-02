@@ -1,0 +1,25 @@
+/* 12-quiz-transcript.css — Interactive Quiz Options, Combo Streak & Transcript */
+.options-stack { display: flex; flex-direction: column; gap: 12px; }
+.option-btn {
+  display: flex; align-items: center; gap: 14px; width: 100%; text-align: left;
+  padding: 15px 20px; border-radius: 16px; border: 2px solid rgba(11,45,107,0.14);
+  background: #fff; font-family: inherit; font-size: 18px; font-weight: 700; cursor: pointer;
+  transition: all 0.25s var(--ease-spring);
+}
+.option-btn:hover { border-color: var(--primary-light); background: #eff6ff; transform: translateX(6px); box-shadow: var(--shadow-sm); }
+.opt-letter {
+  width: 38px; height: 38px; border-radius: 12px; background: var(--primary-soft);
+  color: var(--primary); display: flex; align-items: center; justify-content: center; font-weight: 900; flex-shrink: 0;
+}
+.option-btn.correct { background: #d1fae5; border-color: var(--success); color: #065f46; transform: scale(1.01); }
+.option-btn.correct .opt-letter { background: var(--success); color: #fff; }
+.option-btn.wrong { background: #ffe4e6; border-color: var(--coral); color: #9f1239; animation: shakeWrong 0.45s ease; }
+.option-btn.wrong .opt-letter { background: var(--coral); color: #fff; }
+
+.transcript-box {
+  margin-top: 16px; padding: 18px 22px; border-radius: 16px;
+  background: linear-gradient(135deg, #fffbeb, #fef9c3); border-left: 6px solid var(--gold);
+  font-size: 18px; font-weight: 600; display: none; box-shadow: var(--shadow-sm);
+}
+.transcript-box.show { display: block; animation: slideEnter 0.35s var(--ease-spring); }
+.transcript-box mark { background: #fde047; padding: 2px 7px; border-radius: 6px; font-weight: 900; color: #0f172a; }

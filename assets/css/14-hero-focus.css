@@ -1,0 +1,20 @@
+/* 14-hero-focus.css — Royal RMA Hero Cover & Keyword Focus Cards */
+.hero-cover {
+  background: linear-gradient(135deg, #071b45 0%, #123e94 52%, #0d9488 100%);
+  color: #fff; border-radius: var(--radius-lg); padding: 38px; box-shadow: var(--shadow-lg);
+  border: 1.5px solid rgba(253, 224, 71, 0.28);
+  position: relative; overflow: hidden;
+}
+.teacher-spotlight {
+  display: inline-flex; align-items: center; gap: 14px;
+  background: rgba(255,255,255,0.14); border: 1px solid rgba(253,224,71,0.38);
+  padding: 12px 20px; border-radius: 18px; margin: 16px 0 22px;
+  backdrop-filter: blur(8px);
+}
+.focus-card {
+  background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
+  border: 2px solid rgba(37, 99, 235, 0.2); border-radius: 22px;
+  padding: 24px 18px; text-align: center; box-shadow: var(--shadow-sm);
+  transition: all 0.3s var(--ease-bounce);
+}
+.focus-card:hover { transform: translateY(-6px); border-color: var(--gold); box-shadow: var(--shadow-md); }

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 11–12: Pre-Listening & Set the Scene Video | RMA • GV Lê Thị Diễm Trang</title>
+  <link rel="stylesheet" href="assets/css/01-variables.css">
+  <link rel="stylesheet" href="assets/css/02-aurora-bg.css">
+  <link rel="stylesheet" href="assets/css/03-reset-typography.css">
+  <link rel="stylesheet" href="assets/css/04-keyframes.css">
+  <link rel="stylesheet" href="assets/css/05-navbar-rma-logo.css">
+  <link rel="stylesheet" href="assets/css/06-buttons-fx.css">
+  <link rel="stylesheet" href="assets/css/07-slide-cards.css">
+  <link rel="stylesheet" href="assets/css/08-cards-3d.css">
+  <link rel="stylesheet" href="assets/css/09-warmup-tracker.css">
+  <link rel="stylesheet" href="assets/css/10-audio-studio.css">
+  <link rel="stylesheet" href="assets/css/11-video-theater.css">
+  <link rel="stylesheet" href="assets/css/12-quiz-transcript.css">
+  <link rel="stylesheet" href="assets/css/13-rubout-cards.css">
+  <link rel="stylesheet" href="assets/css/14-hero-focus.css">
+  <link rel="stylesheet" href="assets/css/15-toasts-modals.css">
+  <link rel="stylesheet" href="assets/css/16-wheel-modal.css">
+  <link rel="stylesheet" href="assets/css/17-whiteboard.css">
+  <link rel="stylesheet" href="assets/css/18-cursor-laser.css">
+  <link rel="stylesheet" href="assets/css/19-themes.css">
+  <link rel="stylesheet" href="assets/css/20-responsive-print.css">
+</head>
+<body data-page-index="6">
+  <main class="stage-wrapper">
+    <div class="slide-tabs-bar">
+      <div class="slide-tab-group">
+        <button class="slide-tab-btn active" data-target="0" onclick="switchSubSlide('0')">Slide 11: Pre-Listening Prediction</button>
+        <button class="slide-tab-btn" data-target="1" onclick="switchSubSlide('1')">Slide 12: Set the Scene (Video)</button>
+        <button class="slide-tab-btn" data-target="all" onclick="switchSubSlide('all')">Xem cả 2 Slide</button>
+      </div>
+      <span class="badge-slide-num">III • PRE-LISTENING</span>
+    </div>
+
+    <section class="slide-card" data-slide="0">
+      <span class="badge-stage">III. PRE-LISTENING • PREDICTION</span>
+      <h1 class="slide-title">Watch video and guess the topic.</h1>
+      <p class="slide-subtitle">Dự đoán chủ đề trước khi xem video Set the Scene (chọn phương án dự đoán của lớp):</p>
+
+      <div class="options-stack" style="margin-top:20px;">
+        <button class="option-btn" onclick="guessTopic(this, 'A. A cultural exchange event')">
+          <span class="opt-letter">A</span> A cultural exchange event
+        </button>
+        <button class="option-btn" onclick="guessTopic(this, 'B. A school tour in Indonesia')">
+          <span class="opt-letter">B</span> A school tour in Indonesia
+        </button>
+        <button class="option-btn" onclick="guessTopic(this, 'C. Activities for ASEAN students')">
+          <span class="opt-letter">C</span> Activities for ASEAN students
+        </button>
+      </div>
+      <div id="guess-note" style="margin-top:16px;font-size:17px;font-weight:700;color:var(--primary);"></div>
+    </section>
+
+    <section class="slide-card hidden-slide" data-slide="1">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <div>
+          <span class="badge-stage">III • SET THE SCENE • VIDEO</span>
+          <h1 class="slide-title">What are Lan and Phong talking about?</h1>
+          <p class="slide-subtitle">Nhấn phát video bên dưới để quan sát bối cảnh cuộc trò chuyện giữa Lan và Phong.</p>
+        </div>
+        <button class="btn btn-primary" onclick="toggleCinemaDim()">🎬 Tắt/Bật đèn rạp chiếu</button>
+      </div>
+
+      <div class="video-theater" style="margin-top:18px;">
+        <video controls preload="metadata" poster="assets/images/slide12_video_poster.jpg">
+          <source src="assets/media/video_set_the_scene.mp4" type="video/mp4">
+          Trình duyệt của bạn không hỗ trợ phát video HTML5.
+        </video>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/01-namespace.js"></script>
+  <script src="assets/js/02-lesson-data.js"></script>
+  <script src="assets/js/03-audio-sfx.js"></script>
+  <script src="assets/js/04-toast-notify.js"></script>
+  <script src="assets/js/05-confetti-fireworks.js"></script>
+  <script src="assets/js/06-particles-bg.js"></script>
+  <script src="assets/js/07-tilt-3d.js"></script>
+  <script src="assets/js/08-scroll-reveal.js"></script>
+  <script src="assets/js/09-cursor-laser.js"></script>
+  <script src="assets/js/10-ripple-fx.js"></script>
+  <script src="assets/js/11-tts-speech.js"></script>
+  <script src="assets/js/12-subslides-tabs.js"></script>
+  <script src="assets/js/13-audio-studio.js"></script>
+  <script src="assets/js/14-video-theater.js"></script>
+  <script src="assets/js/15-quiz-engine.js"></script>
+  <script src="assets/js/16-warmup-vocab-fx.js"></script>
+  <script src="assets/js/17-whiteboard-pen.js"></script>
+  <script src="assets/js/18-lucky-wheel.js"></script>
+  <script src="assets/js/19-theme-switcher.js"></script>
+  <script src="assets/js/20-scoreboard-timer.js"></script>
+  <script src="assets/js/21-keyboard-nav.js"></script>
+  <script src="assets/js/22-fullscreen-zoom.js"></script>
+  <script src="assets/js/23-rma-crest-svg.js"></script>
+  <script src="assets/js/24-shell-renderer.js"></script>
+  <script src="assets/js/25-bootstrap.js"></script>
+  <script>
+    function guessTopic(btn, label) {
+      document.querySelectorAll('.option-btn').forEach(b => b.style.borderColor = 'rgba(15,61,138,0.14)');
+      btn.style.borderColor = '#f59e0b';
+      btn.style.background = '#fffbeb';
+      SFX.click();
+      document.getElementById('guess-note').innerHTML = '📌 Lớp đã chọn dự đoán: <strong>' + label + '</strong> — Chuyển sang Slide 12 để xem video và Task 1 để kiểm chứng!';
+    }
+  </script>
+</body>
+</html>

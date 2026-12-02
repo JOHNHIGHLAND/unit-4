@@ -1,0 +1,43 @@
+/* 07-slide-cards.css — Glassmorphic Slide Stage & Sub-Slide Tabs */
+.slide-tabs-bar {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  background: rgba(255,255,255,0.88); backdrop-filter: blur(12px);
+  padding: 10px 16px; border-radius: 16px;
+  border: 1px solid var(--border); box-shadow: var(--shadow-sm);
+}
+.slide-tab-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.slide-tab-btn {
+  padding: 8px 18px; border-radius: 11px; border: 1px solid transparent;
+  background: transparent; color: var(--text-muted); font-family: inherit;
+  font-size: 14px; font-weight: 700; cursor: pointer; transition: all 0.25s var(--ease-spring);
+}
+.slide-tab-btn:hover { background: var(--primary-soft); color: var(--primary); }
+.slide-tab-btn.active {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: #fff; box-shadow: 0 6px 18px rgba(11, 45, 107, 0.28);
+}
+
+.slide-card {
+  background: var(--bg-card); backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.95);
+  border-radius: var(--radius-lg); box-shadow: var(--shadow-md);
+  padding: 32px 36px; position: relative; overflow: hidden;
+  animation: slideEnter 0.5s var(--ease-spring);
+}
+.slide-card.hidden-slide { display: none; }
+.slide-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 6px;
+  background: linear-gradient(90deg, var(--primary), var(--accent), var(--gold), var(--primary-light));
+}
+
+.badge-stage {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: #fff; font-size: 12px; font-weight: 800; padding: 5px 14px;
+  border-radius: 999px; text-transform: uppercase; display: inline-block; letter-spacing: 0.03em;
+}
+.badge-slide-num {
+  background: var(--gold-soft); color: #92400e; font-size: 12px; font-weight: 800;
+  padding: 5px 13px; border-radius: 999px; display: inline-block; border: 1px solid rgba(245,158,11,0.3);
+}
+.slide-title { font-size: clamp(23px, 2.7vw, 33px); font-weight: 900; color: var(--primary); margin-top: 8px; line-height: 1.24; }
+.slide-subtitle { font-size: 16px; color: var(--text-muted); margin-top: 4px; }

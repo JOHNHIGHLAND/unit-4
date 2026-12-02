@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 250" width="220" height="250">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="35%" stop-color="#f59e0b"/>
+      <stop offset="70%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b2454"/>
+      <stop offset="55%" stop-color="#133e8c"/>
+      <stop offset="100%" stop-color="#07193d"/>
+    </linearGradient>
+    <linearGradient id="sashGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#091d42" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#dropShadow)">
+    <!-- Royal Crown -->
+    <path d="M72 52 L64 26 L86 38 L110 16 L134 38 L156 26 L148 52 Z" fill="url(#goldGrad)" stroke="#92400e" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="64" cy="22" r="4" fill="#ef4444" stroke="#fef08a" stroke-width="1.5"/>
+    <circle cx="110" cy="12" r="5" fill="#38bdf8" stroke="#fef08a" stroke-width="1.5"/>
+    <circle cx="156" cy="22" r="4" fill="#ef4444" stroke="#fef08a" stroke-width="1.5"/>
+    <rect x="70" y="50" width="80" height="10" rx="5" fill="url(#goldGrad)" stroke="#92400e" stroke-width="2"/>
+    <circle cx="90" cy="55" r="2.2" fill="#dc2626"/>
+    <circle cx="110" cy="55" r="2.5" fill="#2563eb"/>
+    <circle cx="130" cy="55" r="2.2" fill="#10b981"/>
+
+    <!-- Outer Golden Crest Ring -->
+    <circle cx="110" cy="146" r="84" fill="url(#goldGrad)" stroke="#92400e" stroke-width="3"/>
+    <circle cx="110" cy="146" r="74" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+    <circle cx="110" cy="146" r="67" fill="url(#navyGrad)"/>
+
+    <!-- Diagonal Royal Sash -->
+    <path d="M58 104 L148 194 L162 180 L72 90 Z" fill="url(#sashGrad)" opacity="0.92"/>
+    <path d="M58 104 L148 194" stroke="url(#goldGrad)" stroke-width="2.5"/>
+    <path d="M72 90 L162 180" stroke="url(#goldGrad)" stroke-width="2.5"/>
+
+    <!-- Inner Decorative Ring -->
+    <circle cx="110" cy="146" r="60" fill="none" stroke="rgba(253,230,138,0.45)" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+    <!-- RMA Royal Monogram -->
+    <text x="110" y="158" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="44" letter-spacing="2" fill="url(#goldGrad)" stroke="#07193d" stroke-width="1.5">RMA</text>
+    <text x="110" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="9.5" letter-spacing="3.5" fill="#e2e8f0">ROYAL ACADEMY</text>
+
+    <!-- Bottom Stars -->
+    <polygon points="110,192 112,197 118,197 113,201 115,206 110,203 105,206 107,201 102,197 108,197" fill="#fde047"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+/* 19-themes.css — Switchable Classroom Themes (Royal RMA / Emerald ASEAN / Night) */
+body.theme-emerald {
+  --primary: #065f46;
+  --primary-mid: #047857;
+  --primary-light: #10b981;
+  --primary-soft: #d1fae5;
+  --accent: #0284c7;
+}
+body.theme-emerald .hero-cover {
+  background: linear-gradient(135deg, #064e3b 0%, #047857 52%, #0284c7 100%);
+}
+
+body.theme-royal-dark {
+  --bg-page: #071124;
+  --bg-card: rgba(15, 29, 58, 0.92);
+  --text-main: #f1f5f9;
+  --text-muted: #cbd5e1;
+  --border: rgba(253, 224, 71, 0.22);
+  background: radial-gradient(circle at 20% 20%, #132c63, #060e20 75%);
+}
+body.theme-royal-dark .top-nav,
+body.theme-royal-dark .bottom-dock,
+body.theme-royal-dark .slide-tabs-bar,
+body.theme-royal-dark .modal-box {
+  background: rgba(12, 24, 50, 0.92);
+  color: #f8fafc;
+}
+body.theme-royal-dark .slide-title,
+body.theme-royal-dark .brand-title { color: #fde047; }
+body.theme-royal-dark .option-btn,
+body.theme-royal-dark .rubout-card,
+body.theme-royal-dark .focus-card {
+  background: rgba(22, 41, 82, 0.9);
+  color: #f8fafc;
+}

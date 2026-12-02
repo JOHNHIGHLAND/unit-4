@@ -1,0 +1,15 @@
+/* 16-wheel-modal.css — Lucky Spinner Wheel Modal */
+.wheel-stage {
+  position: relative; width: 290px; height: 290px; margin: 12px auto 18px;
+  display: flex; align-items: center; justify-content: center;
+}
+.wheel-pointer {
+  position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+  width: 0; height: 0; border-left: 14px solid transparent; border-right: 14px solid transparent;
+  border-top: 26px solid #e11d48; z-index: 5; filter: drop-shadow(0 3px 6px rgba(0,0,0,0.3));
+}
+#lucky-wheel-canvas {
+  border-radius: 50%; border: 6px solid #f59e0b;
+  box-shadow: 0 12px 30px rgba(11,45,107,0.28);
+  transition: transform 4.2s cubic-bezier(0.15, 0.85, 0.18, 1);
+}

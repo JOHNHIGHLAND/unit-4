@@ -1,0 +1,13 @@
+/* 20-responsive-print.css — Responsive Breakpoints & Print Styles */
+@media (max-width: 1024px) {
+  .grid-2, .grid-2-equal, .grid-3, .grid-4, .rubout-grid { grid-template-columns: 1fr; }
+  .word-tracker { grid-template-columns: repeat(2, 1fr); }
+  .teacher-pill { display: none; }
+  .slide-card { padding: 22px 18px; }
+}
+
+@media print {
+  .top-nav, .bottom-dock, .lesson-progress-track, #ambient-particles, #confetti-canvas { display: none !important; }
+  body { padding: 0; background: #fff; }
+  .slide-card.hidden-slide { display: block !important; page-break-after: always; }
+}

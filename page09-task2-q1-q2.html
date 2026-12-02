@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 16–17: Task 2 Check Q1 & Q2 | RMA • GV Lê Thị Diễm Trang</title>
+  <link rel="stylesheet" href="assets/css/01-variables.css">
+  <link rel="stylesheet" href="assets/css/02-aurora-bg.css">
+  <link rel="stylesheet" href="assets/css/03-reset-typography.css">
+  <link rel="stylesheet" href="assets/css/04-keyframes.css">
+  <link rel="stylesheet" href="assets/css/05-navbar-rma-logo.css">
+  <link rel="stylesheet" href="assets/css/06-buttons-fx.css">
+  <link rel="stylesheet" href="assets/css/07-slide-cards.css">
+  <link rel="stylesheet" href="assets/css/08-cards-3d.css">
+  <link rel="stylesheet" href="assets/css/09-warmup-tracker.css">
+  <link rel="stylesheet" href="assets/css/10-audio-studio.css">
+  <link rel="stylesheet" href="assets/css/11-video-theater.css">
+  <link rel="stylesheet" href="assets/css/12-quiz-transcript.css">
+  <link rel="stylesheet" href="assets/css/13-rubout-cards.css">
+  <link rel="stylesheet" href="assets/css/14-hero-focus.css">
+  <link rel="stylesheet" href="assets/css/15-toasts-modals.css">
+  <link rel="stylesheet" href="assets/css/16-wheel-modal.css">
+  <link rel="stylesheet" href="assets/css/17-whiteboard.css">
+  <link rel="stylesheet" href="assets/css/18-cursor-laser.css">
+  <link rel="stylesheet" href="assets/css/19-themes.css">
+  <link rel="stylesheet" href="assets/css/20-responsive-print.css">
+</head>
+<body data-page-index="9">
+  <main class="stage-wrapper">
+    <div class="slide-tabs-bar">
+      <div class="slide-tab-group">
+        <button class="slide-tab-btn active" data-target="0" onclick="switchSubSlide('0')">Slide 16: Question 1</button>
+        <button class="slide-tab-btn" data-target="1" onclick="switchSubSlide('1')">Slide 17: Question 2</button>
+        <button class="slide-tab-btn" data-target="all" onclick="switchSubSlide('all')">Xem cả 2 Slide</button>
+      </div>
+      <span class="badge-slide-num">TASK 2 • CHECK ANSWERS</span>
+    </div>
+
+    <section class="slide-card" data-slide="0">
+      <span class="badge-stage">QUESTION 1 / 5</span>
+      <h1 class="slide-title">1. Phong and other ______ are preparing a welcome event.</h1>
+
+      <div class="audio-studio" style="margin:18px 0;">
+        <audio src="assets/media/audio_task2_q1.mp3"></audio>
+        <div class="audio-top-row">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <button class="audio-play-btn">▶</button>
+            <strong>🎧 Audio Bằng chứng — Câu 1</strong>
+          </div>
+          <div class="eq-bars"><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="audio-controls-row">
+          <input type="range" class="audio-seek" min="0" max="100" value="0">
+          <span class="audio-time">00:00 / 00:00</span>
+        </div>
+      </div>
+
+      <div class="options-stack">
+        <button class="option-btn" onclick="selectOption(this, false, 'fb-q1')"><span class="opt-letter">A</span> Teachers</button>
+        <button class="option-btn" onclick="selectOption(this, true, 'fb-q1')"><span class="opt-letter">B</span> Youth Union members</button>
+        <button class="option-btn" onclick="selectOption(this, false, 'fb-q1')"><span class="opt-letter">C</span> Classmates</button>
+      </div>
+
+      <div style="margin-top:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+        <button class="btn btn-gold" onclick="toggleTranscript('tr-q1')">📜 Hiện/Ẩn Transcript bằng chứng</button>
+        <span id="fb-q1" style="font-weight:700;color:var(--primary);"></span>
+      </div>
+      <div class="transcript-box" id="tr-q1">
+        “I'm working with other <mark>members of the school's Youth Union</mark> to prepare a special event to welcome them.”
+      </div>
+    </section>
+
+    <section class="slide-card hidden-slide" data-slide="1">
+      <span class="badge-stage">QUESTION 2 / 5</span>
+      <h1 class="slide-title">2. The group of foreign students will spend ______ at Phong's school.</h1>
+
+      <div class="audio-studio" style="margin:18px 0;">
+        <audio src="assets/media/audio_task2_q2.mp3"></audio>
+        <div class="audio-top-row">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <button class="audio-play-btn">▶</button>
+            <strong>🎧 Audio Bằng chứng — Câu 2</strong>
+          </div>
+          <div class="eq-bars"><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="audio-controls-row">
+          <input type="range" class="audio-seek" min="0" max="100" value="0">
+          <span class="audio-time">00:00 / 00:00</span>
+        </div>
+      </div>
+
+      <div class="options-stack">
+        <button class="option-btn" onclick="selectOption(this, true, 'fb-q2')"><span class="opt-letter">A</span> One day</button>
+        <button class="option-btn" onclick="selectOption(this, false, 'fb-q2')"><span class="opt-letter">B</span> Three days</button>
+        <button class="option-btn" onclick="selectOption(this, false, 'fb-q2')"><span class="opt-letter">C</span> Five days</button>
+      </div>
+
+      <div style="margin-top:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+        <button class="btn btn-gold" onclick="toggleTranscript('tr-q2')">📜 Hiện/Ẩn Transcript bằng chứng</button>
+        <span id="fb-q2" style="font-weight:700;color:var(--primary);"></span>
+      </div>
+      <div class="transcript-box" id="tr-q2">
+        “They'll spend <mark>one day at our school</mark> during their five-day tour in Viet Nam.”
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/01-namespace.js"></script>
+  <script src="assets/js/02-lesson-data.js"></script>
+  <script src="assets/js/03-audio-sfx.js"></script>
+  <script src="assets/js/04-toast-notify.js"></script>
+  <script src="assets/js/05-confetti-fireworks.js"></script>
+  <script src="assets/js/06-particles-bg.js"></script>
+  <script src="assets/js/07-tilt-3d.js"></script>
+  <script src="assets/js/08-scroll-reveal.js"></script>
+  <script src="assets/js/09-cursor-laser.js"></script>
+  <script src="assets/js/10-ripple-fx.js"></script>
+  <script src="assets/js/11-tts-speech.js"></script>
+  <script src="assets/js/12-subslides-tabs.js"></script>
+  <script src="assets/js/13-audio-studio.js"></script>
+  <script src="assets/js/14-video-theater.js"></script>
+  <script src="assets/js/15-quiz-engine.js"></script>
+  <script src="assets/js/16-warmup-vocab-fx.js"></script>
+  <script src="assets/js/17-whiteboard-pen.js"></script>
+  <script src="assets/js/18-lucky-wheel.js"></script>
+  <script src="assets/js/19-theme-switcher.js"></script>
+  <script src="assets/js/20-scoreboard-timer.js"></script>
+  <script src="assets/js/21-keyboard-nav.js"></script>
+  <script src="assets/js/22-fullscreen-zoom.js"></script>
+  <script src="assets/js/23-rma-crest-svg.js"></script>
+  <script src="assets/js/24-shell-renderer.js"></script>
+  <script src="assets/js/25-bootstrap.js"></script>
+  
+</body>
+</html>

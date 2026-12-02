@@ -1,0 +1,20 @@
+/* 17-whiteboard.css — Interactive Classroom Annotation Pen Layer */
+#whiteboard-canvas {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  z-index: 950; pointer-events: none;
+}
+body.pen-active #whiteboard-canvas {
+  pointer-events: auto;
+  cursor: crosshair;
+}
+#pen-palette-bar {
+  position: fixed; bottom: 88px; left: 50%; transform: translateX(-50%);
+  background: rgba(15, 23, 42, 0.92); color: #fff;
+  padding: 8px 16px; border-radius: 999px;
+  display: none; align-items: center; gap: 10px; z-index: 1050;
+  box-shadow: var(--shadow-lg); border: 1px solid rgba(253,224,71,0.35);
+}
+body.pen-active #pen-palette-bar { display: flex; animation: slideEnter 0.25s ease; }
+.pen-swatch {
+  width: 26px; height: 26px; border-radius: 50%; border: 2px solid #fff; cursor: pointer;
+}

@@ -1,0 +1,14 @@
+/* 11-video-theater.css — Set the Scene Video Theater & Cinema Dim Mode */
+.video-theater {
+  position: relative; z-index: 20;
+  background: #070d1c; border-radius: 22px; overflow: hidden;
+  border: 3px solid rgba(245, 158, 11, 0.35); box-shadow: var(--shadow-lg);
+}
+.video-theater video { width: 100%; max-height: 495px; display: block; background: #000; }
+
+#cinema-backdrop {
+  position: fixed; inset: 0; background: rgba(3, 7, 18, 0.86);
+  backdrop-filter: blur(4px); z-index: 15; display: none;
+  transition: opacity 0.35s ease;
+}
+body.cinema-dim #cinema-backdrop { display: block; }

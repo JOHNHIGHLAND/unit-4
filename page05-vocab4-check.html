@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 9–10: Vocabulary 4 & Rub Out Game | RMA • GV Lê Thị Diễm Trang</title>
+  <link rel="stylesheet" href="assets/css/01-variables.css">
+  <link rel="stylesheet" href="assets/css/02-aurora-bg.css">
+  <link rel="stylesheet" href="assets/css/03-reset-typography.css">
+  <link rel="stylesheet" href="assets/css/04-keyframes.css">
+  <link rel="stylesheet" href="assets/css/05-navbar-rma-logo.css">
+  <link rel="stylesheet" href="assets/css/06-buttons-fx.css">
+  <link rel="stylesheet" href="assets/css/07-slide-cards.css">
+  <link rel="stylesheet" href="assets/css/08-cards-3d.css">
+  <link rel="stylesheet" href="assets/css/09-warmup-tracker.css">
+  <link rel="stylesheet" href="assets/css/10-audio-studio.css">
+  <link rel="stylesheet" href="assets/css/11-video-theater.css">
+  <link rel="stylesheet" href="assets/css/12-quiz-transcript.css">
+  <link rel="stylesheet" href="assets/css/13-rubout-cards.css">
+  <link rel="stylesheet" href="assets/css/14-hero-focus.css">
+  <link rel="stylesheet" href="assets/css/15-toasts-modals.css">
+  <link rel="stylesheet" href="assets/css/16-wheel-modal.css">
+  <link rel="stylesheet" href="assets/css/17-whiteboard.css">
+  <link rel="stylesheet" href="assets/css/18-cursor-laser.css">
+  <link rel="stylesheet" href="assets/css/19-themes.css">
+  <link rel="stylesheet" href="assets/css/20-responsive-print.css">
+</head>
+<body data-page-index="5">
+  <main class="stage-wrapper">
+    <div class="slide-tabs-bar">
+      <div class="slide-tab-group">
+        <button class="slide-tab-btn active" data-target="0" onclick="switchSubSlide('0')">Slide 9: Region (n)</button>
+        <button class="slide-tab-btn" data-target="1" onclick="switchSubSlide('1')">Slide 10: Rub Out & Remember</button>
+        <button class="slide-tab-btn" data-target="all" onclick="switchSubSlide('all')">Xem cả 2 Slide</button>
+      </div>
+      <span class="badge-slide-num">II • VOCABULARY CHECK</span>
+    </div>
+
+    <section class="slide-card" data-slide="0">
+      <span class="badge-stage">II. VOCABULARY • WORD 4</span>
+      <h1 class="slide-title">4. region (n) /ˈriː.dʒən/</h1>
+      <div class="grid-2" style="margin-top:20px;">
+        <div class="media-frame">
+          <img src="assets/images/slide09_region.jpg" alt="Region map">
+        </div>
+        <div>
+          <div style="background:#eff6ff;padding:24px;border-radius:20px;border:2px solid rgba(30,92,200,0.2);">
+            <div style="font-size:34px;font-weight:900;color:var(--primary);">region</div>
+            <div style="margin:10px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+              <span class="badge-stage" style="background:var(--accent);">(n)</span>
+              <span style="font-size:19px;font-weight:700;color:#334155;">/ˈriː.dʒən/</span>
+              <button class="btn btn-primary" style="padding:8px 14px;font-size:13px;" onclick="speakEnglish('region')">🔊 Nghe phát âm</button>
+            </div>
+            <div id="mean-4" style="margin-top:16px;padding:16px;border-radius:14px;background:#ecfdf5;font-size:24px;font-weight:800;color:#065f46;display:none;">
+              👉 Khu vực
+            </div>
+            <button class="btn btn-teal" style="margin-top:14px;" onclick="document.getElementById('mean-4').style.display='block';SFX.flip()">👁️ Hiện nghĩa tiếng Việt</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide-card hidden-slide" data-slide="1">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <div>
+          <span class="badge-stage">CHECK VOCABULARY</span>
+          <h1 class="slide-title">🎮 Rub Out and Remember</h1>
+          <p class="slide-subtitle">Giáo viên nhấn từng thẻ để xóa/ẩn từ tiếng Anh hoặc bấm "Xóa tất cả" để kiểm tra trí nhớ học sinh.</p>
+        </div>
+        <div style="display:flex;gap:10px;">
+          <button class="btn btn-gold" onclick="rubAll(true)">🧽 Xóa tất cả từ</button>
+          <button class="btn btn-teal" onclick="rubAll(false)">✨ Hiện tất cả từ</button>
+        </div>
+      </div>
+
+      <div class="rubout-grid">
+        <div class="rubout-card" onclick="toggleRub(this)">
+          <div class="rubout-en">1. make friends with (sb) (v.phr)</div>
+          <div class="rubout-vi">kết bạn với (ai đó)</div>
+        </div>
+        <div class="rubout-card" onclick="toggleRub(this)">
+          <div class="rubout-en">2. foreign students (n.phr)</div>
+          <div class="rubout-vi">học sinh nước ngoài</div>
+        </div>
+        <div class="rubout-card" onclick="toggleRub(this)">
+          <div class="rubout-en">3. (to) come up with (v.phr)</div>
+          <div class="rubout-vi">đưa ra, nghĩ ra</div>
+        </div>
+        <div class="rubout-card" onclick="toggleRub(this)">
+          <div class="rubout-en">4. region (n) /ˈriː.dʒən/</div>
+          <div class="rubout-vi">khu vực</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/01-namespace.js"></script>
+  <script src="assets/js/02-lesson-data.js"></script>
+  <script src="assets/js/03-audio-sfx.js"></script>
+  <script src="assets/js/04-toast-notify.js"></script>
+  <script src="assets/js/05-confetti-fireworks.js"></script>
+  <script src="assets/js/06-particles-bg.js"></script>
+  <script src="assets/js/07-tilt-3d.js"></script>
+  <script src="assets/js/08-scroll-reveal.js"></script>
+  <script src="assets/js/09-cursor-laser.js"></script>
+  <script src="assets/js/10-ripple-fx.js"></script>
+  <script src="assets/js/11-tts-speech.js"></script>
+  <script src="assets/js/12-subslides-tabs.js"></script>
+  <script src="assets/js/13-audio-studio.js"></script>
+  <script src="assets/js/14-video-theater.js"></script>
+  <script src="assets/js/15-quiz-engine.js"></script>
+  <script src="assets/js/16-warmup-vocab-fx.js"></script>
+  <script src="assets/js/17-whiteboard-pen.js"></script>
+  <script src="assets/js/18-lucky-wheel.js"></script>
+  <script src="assets/js/19-theme-switcher.js"></script>
+  <script src="assets/js/20-scoreboard-timer.js"></script>
+  <script src="assets/js/21-keyboard-nav.js"></script>
+  <script src="assets/js/22-fullscreen-zoom.js"></script>
+  <script src="assets/js/23-rma-crest-svg.js"></script>
+  <script src="assets/js/24-shell-renderer.js"></script>
+  <script src="assets/js/25-bootstrap.js"></script>
+  
+</body>
+</html>
